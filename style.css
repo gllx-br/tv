@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: #fff;
+}
+
+header {
+    padding: 12px 20px;
+    font-size: 20px;
+    background: #000;
+}
+
+.top {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: #111;
+}
+
+select, input {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+.player {
+    height: 45vh;
+    background: black;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+}
+
+.channels {
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 8px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.card:hover {
+    background: #2a2a2a;
+}
+
+.card img {
+    width: 100%;
+    height: 70px;
+    object-fit: contain;
+}
+
+#login {
+  position: fixed;
+  inset: 0;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.login-box {
+  background: #111827;
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+}
+
+.login-box h2 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  background: #22c55e;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#erro {
+  color: #f87171;
+  margin-top: 10px;
+}
+
+#creditos {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #9ca3af;
+  text-align: center;
+  font-size: 12px;
+  padding: 6px 0;
+  z-index: 999;
+  backdrop-filter: blur(6px);
+}
+
+#creditos strong {
+  color: #e5e7eb;
+}

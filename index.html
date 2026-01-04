@@ -1,0 +1,53 @@
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+  <div class="login-box">
+    <h2>Acesso restrito</h2>
+    <input type="password" id="senha" placeholder="Digite a senha">
+    <button onclick="entrar()">Entrar</button>
+    <p id="erro"></p>
+  </div>
+</div>
+
+<!-- APP IPTV -->
+<div id="app" style="display:none;">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>IPTV Mundial - by GIL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>📺 IPTV Mundial - Projeto: iptv-org.github.io</header>
+
+<div class="top">
+<select id="modo">
+    <option value="country">🌍 Por País</option>
+    <option value="category">📂 Por Categoria</option>
+</select>
+
+<select id="filtro"></select>
+
+<input placeholder="Buscar canal..." id="busca">
+</div>
+
+<div class="player">
+<video id="player" controls autoplay></video>
+</div>
+
+<div class="channels" id="channels"></div>
+
+</body>
+</html>
+</div>
+
+<script src="auth.js"></script>
+<script src="app.js"></script>
+<footer id="creditos">
+  Feito por <strong>giL</strong> 🤝 <strong>ChatGPT - BTC: 1PbxhU5HhvKExwbhvF1BSCixkwa7f4unjL</strong>
+</footer>
+</body>
