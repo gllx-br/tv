@@ -50,4 +50,12 @@
 <footer id="creditos">
   Feito por <strong>giL</strong> 🤝 <strong>ChatGPT - BTC: 1PbxhU5HhvKExwbhvF1BSCixkwa7f4unjL</strong>
 </footer>
+  <script>
+  if (!localStorage.getItem("visitado_gllx")) {
+    fetch("https://api.countapi.xyz/hit/gllx-tv/acessos")
+      .then(() => localStorage.setItem("visitado_gllx", "true"))
+      .catch(() => {});
+  }
+</script>
 </body>
+
